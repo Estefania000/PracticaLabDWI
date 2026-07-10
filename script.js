@@ -51,7 +51,7 @@ document.getElementById('formEdad').addEventListener('submit', function(e) {
         meses = meses + 12;
     }
     
-    resultado.innerHTML = 'Tienes ' + edad + ' anos y ' + meses + ' meses.';
+    resultado.innerHTML = 'Tienes ' + edad + ' años y ' + meses + ' meses.';
 });
 
 // Parte Ejercicio 2: Convertidor de temperaturas
