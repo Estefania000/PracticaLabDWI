@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica de Laboratorio DWI realizada por Martínez Rojas Esstefania</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu de navegacion -->
+    <nav>
+        <a href="#" onclick="mostrar('ejercicio1')">Ejercicio 1: Edad</a>
+        <a href="#" onclick="mostrar('ejercicio2')">Ejercicio 2: Conversor</a>
+        <a href="#" onclick="mostrar('ejercicio3')">Ejercicio 3: Tareas</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <div id="contenido">
+
+        <!-- Ejercicio 1: Calculadora de edad -->
+        <div id="ejercicio1" class="vista">
+            <h2>Calculadora de edad</h2>
+            <p>Ingresa tu fecha de nacimiento:</p>
+            
+            <form id="formEdad">
+                <label>Dia: <input type="number" id="dia" min="1" max="31" required></label>
+                <label>Mes: <input type="number" id="mes" min="1" max="12" required></label>
+                <label>Anio: <input type="number" id="anio" min="1900" required></label>
+                <button type="submit">Calcular edad</button>
+            </form>
+            
+            <div id="resultadoEdad"></div>
+        </div>
+
+        <!-- Ejercicio 2: Convertidor de temperaturas -->
+        <div id="ejercicio2" class="vista" style="display:none;">
+            <h2>Convertidor de temperaturas</h2>
+            
+            <form id="formTemp">
+                <label>Valor: <input type="number" id="valorTemp" required></label>
+                
+                <label>De:
+                    <select id="origen">
+                        <option value="Celsius">Celsius</option>
+                        <option value="Fahrenheit">Fahrenheit</option>
+                        <option value="Kelvin">Kelvin</option>
+                    </select>
+                </label>
+                
+                <label>A:
+                    <select id="destino">
+                        <option value="Celsius">Celsius</option>
+                        <option value="Fahrenheit">Fahrenheit</option>
+                        <option value="Kelvin">Kelvin</option>
+                    </select>
+                </label>
+                
+                <button type="submit" id="btnConvertir" disabled>Convertir</button>
+            </form>
+            
+            <div id="resultadoTemp"></div>
+        </div>
+
+        <!-- Ejercicio 3: Gestor de tareas -->
+        <div id="ejercicio3" class="vista" style="display:none;">
+            <h2>Gestor de tareas</h2>
+            
+            <form id="formTarea">
+                <input type="text" id="descTarea" placeholder="Nueva tarea..." required>
+                <button type="submit">Agregar</button>
+            </form>
+            
+            <ul id="listaTareas"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
